@@ -4,6 +4,8 @@ All notable changes to slipway are documented here. The format is based on [Keep
 
 ## [Unreleased]
 
+## [0.2.1] — 2026-11-30
+
 - **iPhone Duo screenshots**: `make asc-screenshots` carries a `shots/duo/` set to the App Store's iPhone Duo slot. One set holds both screens — folded (1398×2034) and unfolded (2007×2853), portrait or landscape.
 
 ## [0.2.0] — 2026-11-04
