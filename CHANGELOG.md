@@ -4,6 +4,8 @@ All notable changes to slipway are documented here. The format is based on [Keep
 
 ## [Unreleased]
 
+- **iPhone Duo screenshots**: `make asc-screenshots` carries a `shots/duo/` set to the App Store's iPhone Duo slot. One set holds both screens — folded (1398×2034) and unfolded (2007×2853), portrait or landscape.
+
 ## [0.2.0] — 2026-11-04
 
 - **The App Store Connect sync**, from the projects' copies: `make asc-listing` writes the listing text from `Scripts/asc/listing.json`, and `make asc-screenshots` the captures in `shots/` in `Scripts/asc/shots.json`'s store order, each a dry run unless `-apply`. Only the screenshots that changed are uploaded, matched by MD5, so the rest aren't processed again; `ALL=1` replaces every one. iPhone, iPad, Mac and Watch sets, one language or several.
