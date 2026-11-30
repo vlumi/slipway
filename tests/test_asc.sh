@@ -84,6 +84,16 @@ test_a_wrong_sized_capture_stops_the_run() {
     assert_contains "$OUT" "expected 1320x2868"
 }
 
+test_a_duo_set_takes_both_screens() {
+    new_project ios
+    mkdir -p shots
+    png shots/folded.png 1398 2034 f
+    png shots/open.png 2853 2007 o
+    png shots/phone.png 1320 2868 p
+    asc_py 'from asc_screenshots import check_sizes; check_sizes(["shots/folded.png", "shots/open.png"], "duo")'
+    assert_fails asc_py 'from asc_screenshots import check_sizes; check_sizes(["shots/phone.png"], "duo")'
+}
+
 test_targets_run_the_venv_without_bytecode() {
     new_project ios
     fake_venv
